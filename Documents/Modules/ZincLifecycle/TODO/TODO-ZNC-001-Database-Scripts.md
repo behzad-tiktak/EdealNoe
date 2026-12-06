@@ -1,0 +1,39 @@
+---
+doc_type: testing
+status: draft
+summary: تسک‌های باقی‌مانده برای ایجاد اسکریپت‌های پایگاه‌داده ماژول ZNC
+tags:
+  - todo
+  - database
+  - zinc-lifecycle
+domain: zinc-lifecycle
+created: 2026-12-04
+updated: 2026-12-04
+author: Team Leader
+security_classification: internal
+priority: High
+task_type: Feature
+related_documents:
+  - "[[IDX-ZNC-Overview|راهنمای ماژول زینک]]"
+  - "[[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]"
+  - "[[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]"
+aliases:
+  - تسک‌های دیتابیس زینک
+version: 1
+---
+
+# TODO: اسکریپت‌های پایگاه‌داده ماژول ZNC
+
+## تسک‌های باقی‌مانده
+
+1. [ ] ایجاد اسکریپت CREATE TABLE برای ZincAsset
+2. [ ] ایجاد اسکریپت CREATE TABLE برای ZincMovementLog
+3. [ ] ایجاد اسکریپت Constraints و Foreign Keys
+4. [ ] ایجاد اسکریپت Indexها برای بهبود عملکرد
+5. [ ] ایجاد اسکریپت Insert داده‌های اولیه (Lookup tables)
+6. [ ] بررسی‌اندازةynchronization با RBAC ماژول
+
+## ارجاعات
+
+- [[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]
+- [[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]

@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "7416b64facc9d590",
+    "type": "split",
+    "children": [
+      {
+        "id": "fc7b616a903e5cc7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "565691972d9a8755",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "INV-DOM-001-Warehouse"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7193716a515bc281",
+    "type": "split",
+    "children": [
+      {
+        "id": "5644b81149ede914",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c4cd6d98b2bcbb4b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "267e25e33b7cbbb9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ce609492c4bf7f0b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "62412d4ae2f5516b",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee14b759e3311011",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fba727b9de56d0ce",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "4c1567b30ac5ee57",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01-BRD-Business-Requirements.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "cb9b5620c6b813b1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e8537ff6e5f47be5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "6b47039d49b62a08",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01-BRD-Business-Requirements.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "print:Print note": false
+    }
+  },
+  "active": "565691972d9a8755",
+  "lastOpenFiles": [
+    "Modules/Inventory/Knowledge-Base/INV-DIA-001-Inventory-Flow.md",
+    "Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",
+    "Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md",
+    "Modules/ZincLifecycle/Knowledge-Base/ZNC-BIZ-001-Business-Rules.md",
+    "Modules/Delivery/IDX-DLV-Overview.md",
+    "Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
+    "Modules/Delivery/Knowledge-Base/DLV-BIZ-001-Business-Rules.md",
+    "02-Modules/Module-ZincLifecycle.md",
+    "02-Modules/Module-Production.md",
+    "02-Modules/Module-OrderManagement.md",
+    "02-Modules/Module-Inventory.md",
+    "02-Modules/Module-Delivery.md",
+    "03-Diagrams/Inventory-Flow.md",
+    "BRD-Root-Business-Requirements.md",
+    "ADR-Root-Proposed-Changes.md",
+    "IDX-Root-Overview.md",
+    "01-BRD-Business-Requirements-Final.md",
+    "01-BRD-Business-Requirements.md",
+    "Untitled.base",
+    "03-Diagrams/Order-State-Diagram.md",
+    "03-Diagrams/Order-Registration-Flow.md",
+    "03-Diagrams/Production-Flow.md",
+    "03-Diagrams/Zinc-State-Diagram.md",
+    "00-Index.md",
+    "04-Proposed-Changes.md",
+    "05-Open-Questions.md",
+    "Welcome.md",
+    "03-Diagrams",
+    "02-Modules"
+  ]
+}
