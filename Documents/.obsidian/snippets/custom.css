@@ -1,0 +1,14 @@
+/* داخل فایل custom.css */
+.my-box {
+  background-color: #2c3e00;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* استایل مخصوص یک یادداشت خاص */
+.special-note h1 {
+  color: #e67e22;
+  text-align: center;
+}
+

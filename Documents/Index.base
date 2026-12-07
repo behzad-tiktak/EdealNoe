@@ -1,0 +1,7 @@
+views:
+  - type: table
+    name: View
+    order:
+      - file.name
+      - summary
+      - title

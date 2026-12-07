@@ -4,21 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "fc7b616a903e5cc7",
+        "id": "50b9da30e16d06b5",
         "type": "tabs",
         "children": [
           {
-            "id": "565691972d9a8755",
+            "id": "0d1e72de3515a286",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
-                "mode": "preview",
-                "source": false
+                "file": "Index.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "INV-DOM-001-Warehouse"
+              "icon": "lucide-table",
+              "title": "Index"
             }
           }
         ]
@@ -99,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
+                "file": "Index.base",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +117,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01-BRD-Business-Requirements.md",
+                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +160,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-BRD-Business-Requirements.md",
+                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -170,7 +169,8 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -188,14 +188,16 @@
       "print:Print note": false
     }
   },
-  "active": "565691972d9a8755",
+  "active": "0d1e72de3515a286",
   "lastOpenFiles": [
+    "Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
+    "Index.base",
+    "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
     "Modules/Inventory/Knowledge-Base/INV-DIA-001-Inventory-Flow.md",
     "Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",
     "Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md",
     "Modules/ZincLifecycle/Knowledge-Base/ZNC-BIZ-001-Business-Rules.md",
     "Modules/Delivery/IDX-DLV-Overview.md",
-    "Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
     "Modules/Delivery/Knowledge-Base/DLV-BIZ-001-Business-Rules.md",
     "02-Modules/Module-ZincLifecycle.md",
     "02-Modules/Module-Production.md",
@@ -208,15 +210,12 @@
     "IDX-Root-Overview.md",
     "01-BRD-Business-Requirements-Final.md",
     "01-BRD-Business-Requirements.md",
-    "Untitled.base",
     "03-Diagrams/Order-State-Diagram.md",
     "03-Diagrams/Order-Registration-Flow.md",
     "03-Diagrams/Production-Flow.md",
     "03-Diagrams/Zinc-State-Diagram.md",
     "00-Index.md",
     "04-Proposed-Changes.md",
-    "05-Open-Questions.md",
-    "Welcome.md",
     "03-Diagrams",
     "02-Modules"
   ]
