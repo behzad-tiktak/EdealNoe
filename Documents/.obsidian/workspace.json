@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "KB-Root-Open-Questions.md",
+                "file": "03-Diagrams/Production-Flow.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "KB-Root-Open-Questions"
+              "title": "Production-Flow"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "KB-Root-Open-Questions.md",
+                "file": "03-Diagrams/Production-Flow.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -191,16 +191,18 @@
   },
   "active": "0d1e72de3515a286",
   "lastOpenFiles": [
+    "BRD-Root-Business-Requirements.md",
+    "03-Diagrams/Inventory-Flow.md",
+    "ADR-Root-Proposed-Changes.md",
+    "IDX-Root-Overview.md",
+    "KB-Root-Open-Questions.md",
     "assent/Vazir-Regular-FD-UI.woff",
     "assent/Vazir-Regular-FD-UI.ttf",
     "assent/Vazir-Regular-FD-UI.eot",
     "assent/Vazir-Regular-FD-UI.woff2",
     "assent",
     "New folder",
-    "IDX-Root-Overview.md",
     "IDX-Modules-Overview.md",
-    "BRD-Root-Business-Requirements.md",
-    "ADR-Root-Proposed-Changes.md",
     "Index.base",
     "css/custom.css",
     "css",
@@ -217,7 +219,6 @@
     "02-Modules/Module-OrderManagement.md",
     "02-Modules/Module-Inventory.md",
     "02-Modules/Module-Delivery.md",
-    "03-Diagrams/Inventory-Flow.md",
     "01-BRD-Business-Requirements-Final.md",
     "01-BRD-Business-Requirements.md",
     "03-Diagrams/Order-State-Diagram.md",
@@ -225,7 +226,6 @@
     "03-Diagrams/Production-Flow.md",
     "03-Diagrams/Zinc-State-Diagram.md",
     "00-Index.md",
-    "03-Diagrams",
-    "02-Modules"
+    "03-Diagrams"
   ]
 }

@@ -4,6 +4,7 @@ project: JCG-Core
 diagram_type: flowchart
 tags: [diagram, flow, production, mes]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 🏭 فلوچارت فرآیند تولید (Production Flow)
 
 این فلوچارت فرآیند کامل از لحظه تأیید سفارش تا تکمیل تولید و گزارش ضایعات را نشان می‌دهد.
