@@ -1,4 +1,13 @@
 body{
 	direction:rtl;
 }
+@font-face {
+    font-family: 'Vazir';
+    src: url("/EdealNoe/Documents/assent/Vazir-Regular-FD-UI.eot") format("embedded-opentype"), url("/EdealNoe/Documents/assent/Vazir-Regular-FD-UI#iefix") format("embedded-opentype"), url("/EdealNoe/Documents/assent/Vazir-Regular-FD-UI.ttf") format("truetype"), url("/EdealNoe/Documents/assent/Vazir-Regular-FD-UI.woff") format("woff"), url("../fonts/Vazir-Regular-FD-UI.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+p, h1, h2, h3, h4, h5, span, a, i, b, label, legend, .btn, input, textarea, select, ol, ul, q, blockquote, address, sub, sup, th, td, small, font-face, strong {
+    font-family: "Vazir", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
 

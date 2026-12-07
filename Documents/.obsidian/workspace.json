@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ADR-Root-Proposed-Changes.md",
+                "file": "KB-Root-Open-Questions.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "ADR-Root-Proposed-Changes"
+              "title": "KB-Root-Open-Questions"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ADR-Root-Proposed-Changes.md",
+                "file": "KB-Root-Open-Questions.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -191,10 +191,19 @@
   },
   "active": "0d1e72de3515a286",
   "lastOpenFiles": [
+    "assent/Vazir-Regular-FD-UI.woff",
+    "assent/Vazir-Regular-FD-UI.ttf",
+    "assent/Vazir-Regular-FD-UI.eot",
+    "assent/Vazir-Regular-FD-UI.woff2",
+    "assent",
+    "New folder",
+    "IDX-Root-Overview.md",
+    "IDX-Modules-Overview.md",
+    "BRD-Root-Business-Requirements.md",
+    "ADR-Root-Proposed-Changes.md",
     "Index.base",
     "css/custom.css",
     "css",
-    "New folder",
     "Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
     "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
     "Modules/Inventory/Knowledge-Base/INV-DIA-001-Inventory-Flow.md",
@@ -209,9 +218,6 @@
     "02-Modules/Module-Inventory.md",
     "02-Modules/Module-Delivery.md",
     "03-Diagrams/Inventory-Flow.md",
-    "BRD-Root-Business-Requirements.md",
-    "ADR-Root-Proposed-Changes.md",
-    "IDX-Root-Overview.md",
     "01-BRD-Business-Requirements-Final.md",
     "01-BRD-Business-Requirements.md",
     "03-Diagrams/Order-State-Diagram.md",
@@ -219,7 +225,6 @@
     "03-Diagrams/Production-Flow.md",
     "03-Diagrams/Zinc-State-Diagram.md",
     "00-Index.md",
-    "04-Proposed-Changes.md",
     "03-Diagrams",
     "02-Modules"
   ]

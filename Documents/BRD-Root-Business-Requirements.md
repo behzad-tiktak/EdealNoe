@@ -14,6 +14,7 @@ aliases:
   - BRD
   - Business Requirements Document
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 📘 سند نیازمندی‌های کسب‌وکار (BRD) - پروژه JCG-Core
 
 ## ۱. مقدمه و چشم‌انداز

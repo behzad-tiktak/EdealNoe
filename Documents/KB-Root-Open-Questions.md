@@ -13,7 +13,7 @@ version: 1
 aliases:
   - Open Questions
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # ❓ سوالات باز و موارد نیازمند تصمیم
 
 این سوالات باید در جلسه بعدی با مشتری شفاف شوند.

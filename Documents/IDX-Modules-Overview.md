@@ -16,7 +16,7 @@ aliases:
   - Module Index
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # راهنمای ماژول‌ها (Modules Overview)
 
 این فایل فهرست toutes ماژول‌های فعال سیستم JCG-Core است. هر ماژول یک **توکن پایدار تمام‌بزرگ** دارد که در نام‌گذاری فایل‌ها و اسکریپت‌های پایگاه‌داده استفاده می‌شود.
