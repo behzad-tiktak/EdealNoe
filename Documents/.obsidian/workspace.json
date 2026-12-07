@@ -11,13 +11,14 @@
             "id": "0d1e72de3515a286",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Index.base",
-                "viewName": "View"
+                "file": "ADR-Root-Proposed-Changes.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "Index"
+              "icon": "lucide-file",
+              "title": "ADR-Root-Proposed-Changes"
             }
           }
         ]
@@ -98,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Index.base",
+                "file": "ADR-Root-Proposed-Changes.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -190,11 +191,11 @@
   },
   "active": "0d1e72de3515a286",
   "lastOpenFiles": [
+    "Index.base",
     "css/custom.css",
     "css",
     "New folder",
     "Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
-    "Index.base",
     "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
     "Modules/Inventory/Knowledge-Base/INV-DIA-001-Inventory-Flow.md",
     "Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",

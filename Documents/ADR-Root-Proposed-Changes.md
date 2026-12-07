@@ -14,7 +14,7 @@ aliases:
   - اصلاحات پیشنهادی
   - Proposed Changes
 ---
-<link rel="stylesheet" href="https://behzad-tiktak.github.io/EdealNoe/Documents/css/custom.css">
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # ⚠️ اصلاحات پیشنهادی فرآیند - نیاز به تأیید مشتری
 
 > **توجه مهم**: این سند شامل تغییراتی است که نسبت به فرآیند فعلی پیشنهاد می‌شود. اجرای این تغییرات نیازمند **تأیید رسمی و کتبی مشتری** است. لطفاً این سند را در جلسه بعدی با مشتری بررسی و امضا بگیرید.
