@@ -14,8 +14,8 @@ updated: 2026-12-04
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-ZNC-Overview|راهنمای ماژول زینک]]"
-  - "[[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]"
+  - "[راهنمای ماژول زینک](../IDX-ZNC-Overview.md)"
+  - "[تاریخچه حرکات زینک](ZNC-DOM-002-Zinc-Movement-Log.md)"
 aliases:
   - موجودیت ZincAsset
 version: 1
@@ -63,5 +63,5 @@ IF Zinc.WasInProduction = 1 AND Zinc.ReturnedToWarehouse = 1 THEN REQUIRE Physic
 
 ## ارجاعات
 
-- [[ZNC-BIZ-001-Business-Rules|قوانین تجاری زینک]]
-- [[IDX-ORD-Overview|ماژول سفارشات]] (برای CurrentOrderId)
+- [قوانین تجاری زینک](ZNC-BIZ-001-Business-Rules.md)
+- [ماژول سفارشات](../../OrderManagement/IDX-ORD-Overview.md) (برای CurrentOrderId)

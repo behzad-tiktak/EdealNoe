@@ -13,8 +13,8 @@ updated: 2026-12-04
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-ZNC-Overview|راهنمای ماژول زینک]]"
-  - "[[ZNC-BIZ-001-Business-Rules|قوانین تجاری زینک]]"
+  - "[راهنمای ماژول زینک](../IDX-ZNC-Overview.md)"
+  - "[قوانین تجاری زینک](ZNC-BIZ-001-Business-Rules.md)"
 aliases:
   - نمودار حالت زینک
 version: 1
@@ -147,5 +147,5 @@ THEN REQUIRE PhysicalStatusCheck(New, Used, Damaged)
 
 ## ارجاعات
 
-- [[ZNC-BIZ-001-Business-Rules|قوانین تجاری زینک]]
-- [[IDX-ORD-Overview|ماژول سفارشات]]
+- [قوانین تجاری زینک](ZNC-BIZ-001-Business-Rules.md)
+- [ماژول سفارشات](../../OrderManagement/IDX-ORD-Overview.md)

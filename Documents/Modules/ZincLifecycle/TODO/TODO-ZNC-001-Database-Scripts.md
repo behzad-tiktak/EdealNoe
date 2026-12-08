@@ -14,9 +14,9 @@ security_classification: internal
 priority: High
 task_type: Feature
 related_documents:
-  - "[[IDX-ZNC-Overview|راهنمای ماژول زینک]]"
-  - "[[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]"
-  - "[[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]"
+  - "[راهنمای ماژول زینک](../IDX-ZNC-Overview.md)"
+  - "[موجودیت ZincAsset](../Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md)"
+  - "[تاریخچه حرکات زینک](../Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md)"
 aliases:
   - تسک‌های دیتابیس زینک
 version: 1
@@ -35,5 +35,5 @@ version: 1
 
 ## ارجاعات
 
-- [[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]
-- [[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]
+- [موجودیت ZincAsset](../Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md)
+- [تاریخچه حرکات زینک](../Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md)

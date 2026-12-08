@@ -119,7 +119,7 @@ THEN
 
 ## ارجاعات
 
-- [[PRD-DOM-001-ProductionOrder|سفارش تولید]]
-- [[PRD-DIA-001-Production-Flow|فلوچارت تولید]]
-- [[IDX-PRD-Overview|راهنمای ماژول تولید]]
-- [[IDX-ZNC-Overview|ماژول زینک]]
+- [سفارش تولید](PRD-DOM-001-ProductionOrder.md)
+- [فلوچارت تولید](PRD-DIA-001-Production-Flow.md)
+- [راهنمای ماژول تولید](../IDX-PRD-Overview.md)
+- [ماژول زینک](../../ZincLifecycle/IDX-ZNC-Overview.md)

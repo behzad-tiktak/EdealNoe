@@ -93,8 +93,8 @@ flowchart TD
 
 ## ارجاعات
 
-- [[PRD-BIZ-001-Business-Rules|قوانین تجاری تولید]]
-- [[IDX-PRD-Overview|راهنمای ماژول تولید]]
-- [[IDX-ORD-Overview|ماژول سفارشات]]
-- [[IDX-INV-Overview|ماژول انبار]]
-- [[IDX-ZNC-Overview|ماژول زینک]]
+- [قوانین تجاری تولید](PRD-BIZ-001-Business-Rules.md)
+- [راهنمای ماژول تولید](../IDX-PRD-Overview.md)
+- [ماژول سفارشات](../../OrderManagement/IDX-ORD-Overview.md)
+- [ماژول انبار](../../Inventory/IDX-INV-Overview.md)
+- [ماژول زینک](../../ZincLifecycle/IDX-ZNC-Overview.md)

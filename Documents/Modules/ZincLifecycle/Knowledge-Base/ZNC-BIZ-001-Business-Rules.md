@@ -12,10 +12,10 @@ updated: 2026-12-04
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-ZNC-Overview|راهنمای ماژول زینک]]"
-  - "[[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]"
-  - "[[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]"
-  - "[[ZNC-DIA-001-Zinc-State-Diagram|نمودار حالت زینک]]"
+  - "[راهنمای ماژول زینک](../IDX-ZNC-Overview.md)"
+  - "[موجودیت ZincAsset](ZNC-DOM-001-Zinc-Asset-Entity.md)"
+  - "[تاریخچه حرکات زینک](ZNC-DOM-002-Zinc-Movement-Log.md)"
+  - "[نمودار حالت زینک](ZNC-DIA-001-Zinc-State-Diagram.md)"
 aliases:
   - قوانین تجاری زینک
 version: 1
@@ -101,6 +101,6 @@ THEN CreateTask(CustomerService, "تعیین تکلیف زینک خراب")
 
 ## ارجاعات
 
-- [[ZNC-DIA-001-Zinc-State-Diagram|نمودار حالت زینک]]
-- [[IDX-ORD-Overview|ماژول سفارشات]]
-- [[IDX-PRD-Overview|ماژول تولید]]
+- [نمودار حالت زینک](ZNC-DIA-001-Zinc-State-Diagram.md)
+- [ماژول سفارشات](../../OrderManagement/IDX-ORD-Overview.md)
+- [ماژول تولید](../../Production/IDX-PRD-Overview.md)

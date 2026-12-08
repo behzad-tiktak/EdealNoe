@@ -36,8 +36,8 @@ version: 1
 
 ## ارجاعات
 
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
-- سوالات باز: [[KB-Root-Open-Questions]]
+- ماژول سفارشات: [IDX-ORD-Overview](../OrderManagement/IDX-ORD-Overview.md)
+- ماژول انبار: [IDX-INV-Overview](../Inventory/IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../ZincLifecycle/IDX-ZNC-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../../ADR-Root-Proposed-Changes.md)
+- سوالات باز: [KB-Root-Open-Questions](../../KB-Root-Open-Questions.md)

@@ -306,8 +306,8 @@ flowchart LR
 
 ## ارجاعات
 
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
-- سوالات باز: [[KB-Root-Open-Questions#دسته-۳-فروش-مقوا-و-مالی]]
+- ماژول سفارشات: [IDX-ORD-Overview](../Modules/OrderManagement/IDX-ORD-Overview.md)
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)
+- سوالات باز: [KB-Root-Open-Questions#دسته-۳-فروش-مقوا-و-مالی](../KB-Root-Open-Questions.md#دسته-۳-فروش-مقوا-و-مالی)

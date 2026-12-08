@@ -94,7 +94,7 @@ tags: [module, production, mes, manufacturing]
 | SupervisorScheduledAt | datetime? | زمان حضور ناظر |
 
 ## نمودار فرآیند
-> ارجاع: [[Production-Flow|فلوچارت فرآیند تولید]]
+> ارجاع: [فلوچارت فرآیند تولید](../03-Diagrams/Production-Flow.md)
 
 ## قوانین تجاری (Business Rules)
 
@@ -316,8 +316,8 @@ Customer must decide: - Provide new zinc → Order returns to Approved - Use alt
 6. **بسته‌بندی (Packing)**: بسته‌بندی نهایی
 
 ## ارجاعات
-- فلوچارت تولید: [[Production-Flow|فلوچارت فرآیند تولید]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- فلوچارت تولید: [فلوچارت فرآیند تولید](../03-Diagrams/Production-Flow.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../Modules/OrderManagement/IDX-ORD-Overview.md)
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)

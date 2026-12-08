@@ -31,6 +31,6 @@ version: 1
 
 ## ارجاعات
 
-- [[ZNC-DOM-001-Zinc-Asset-Entity|زینک]] (OwnerCustomerId)
-- [[INV-DOM-001-Warehouse|انبار]] (OwnerCustomerId)
-- [[ORD-DOM-001-Order-Entity|سفارش]] (CustomerId)
+- [زینک](../../ZincLifecycle/Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md) (OwnerCustomerId)
+- [انبار](../../Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md) (OwnerCustomerId)
+- [سفارش](../../OrderManagement/Knowledge-Base/ORD-DOM-001-Order-Entity.md) (CustomerId)

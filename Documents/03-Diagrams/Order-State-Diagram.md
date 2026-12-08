@@ -96,6 +96,6 @@ stateDiagram-v2
 
 ## ارجاعات
 
-- فرآیند ثبت سفارش: [[Order-Registration-Flow|فلوچارت ثبت سفارش]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- تعامل با زینک: [[Zinc-State-Diagram|نمودار حالت زینک]]
+- فرآیند ثبت سفارش: [فلوچارت ثبت سفارش](Order-Registration-Flow.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../Modules/OrderManagement/IDX-ORD-Overview.md)
+- تعامل با زینک: [نمودار حالت زینک](Zinc-State-Diagram.md)

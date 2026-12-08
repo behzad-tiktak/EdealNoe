@@ -90,7 +90,7 @@ tags: [module, order, sales, core]
 | Reason | string | دلیل تغییر |
 
 ## نمودار حالت
-> ارجاع: [[Order-State-Diagram|نمودار حالت سفارش]]
+> ارجاع: [نمودار حالت سفارش](../03-Diagrams/Order-State-Diagram.md)
 
 ## قوانین تجاری (Business Rules)
 
@@ -253,9 +253,9 @@ IF Order.RequiresSupervisor = true THEN WHEN ProductionManager schedules Printin
 - زمان تقریبی حضور ناظر
 
 ## ارجاعات
-- نمودار حالت سفارش: [[Order-State-Diagram|نمودار حالت سفارش]]
-- فلوچارت ثبت سفارش: [[Order-Registration-Flow|فلوچارت ثبت سفارش]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- ماژول تولید: [[IDX-PRD-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- نمودار حالت سفارش: [نمودار حالت سفارش](../03-Diagrams/Order-State-Diagram.md)
+- فلوچارت ثبت سفارش: [فلوچارت ثبت سفارش](../03-Diagrams/Order-Registration-Flow.md)
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+- ماژول تولید: [IDX-PRD-Overview](../Modules/Production/IDX-PRD-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)

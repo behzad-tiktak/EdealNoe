@@ -120,6 +120,6 @@ flowchart TD
 
 ## ارجاعات
 
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- فرآیند تولید: [[IDX-PRD-Overview]]
+- ماژول انبار: [IDX-INV-Overview](../IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../../ZincLifecycle/IDX-ZNC-Overview.md)
+- فرآیند تولید: [IDX-PRD-Overview](../../Production/IDX-PRD-Overview.md)

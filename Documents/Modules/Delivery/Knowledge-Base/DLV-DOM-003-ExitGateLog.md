@@ -31,5 +31,5 @@ version: 1
 
 ## ارجاعات
 
-- [[DLV-DOM-002-ExitPermission|مجوز خروج]]
-- [[IDX-DLV-Overview|راهنمای ماژول تحویل]]
+- [مجوز خروج](DLV-DOM-002-ExitPermission.md)
+- [راهنمای ماژول تحویل](../IDX-DLV-Overview.md)

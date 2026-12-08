@@ -21,26 +21,26 @@ version: 1
 ## دامنه پروژه
 
 - ماژول‌های سیستم:
-  - [[IDX-ORD-Overview|مدیریت سفارشات]]
-  - [[IDX-INV-Overview|انبارداری چندمکانی]]
-  - [[IDX-ZNC-Overview|چرخه حیات زینک و قالب]]
-  - [[IDX-PRD-Overview|مدیریت خط تولید (MES)]]
-  - [[IDX-DLV-Overview|تحویل و مجوز خروج]]
+  - [مدیریت سفارشات](Modules/OrderManagement/IDX-ORD-Overview.md)
+  - [انبارداری چندمکانی](Modules/Inventory/IDX-INV-Overview.md)
+  - [چرخه حیات زینک و قالب](Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+  - [مدیریت خط تولید (MES)](Modules/Production/IDX-PRD-Overview.md)
+  - [تحویل و مجوز خروج](Modules/Delivery/IDX-DLV-Overview.md)
 
 ## نمودارهای کلیدی
 
-- [[Order-State-Diagram|نمودار حالت سفارش]]
-- [[Zinc-State-Diagram|نمودار حالت زینک]]
-- [[Order-Registration-Flow|فلوچارت ثبت سفارش]]
-- [[Production-Flow|فلوچارت فرآیند تولید]]
-- [[Inventory-Flow|فلوچارت فرآیند انبار]]
+- [نمودار حالت سفارش](03-Diagrams/Order-State-Diagram.md)
+- [نمودار حالت زینک](03-Diagrams/Zinc-State-Diagram.md)
+- [فلوچارت ثبت سفارش](03-Diagrams/Order-Registration-Flow.md)
+- [فلوچارت فرآیند تولید](03-Diagrams/Production-Flow.md)
+- [فلوچارت فرآیند انبار](03-Diagrams/Inventory-Flow.md)
 
 ## وضعیت فعلی
 
 - ✅ مصاحبه با مشتری انجام شده
 - ✅ استخراج سناریوهای کسب‌وکار
 - ✅ طراحی اولیه فرآیندهای اصلاح‌شده
-- 🔄 **در انتظار تأیید رسمی مشتری بر روی [[ADR-Root-Proposed-Changes|اصلاحات پیشنهادی]]**
+- 🔄 **در انتظار تأیید رسمی مشتری بر روی [اصلاحات پیشنهادی](ADR-Root-Proposed-Changes.md)**
 - ⏳ طراحی دیتابیس
 - ⏳ شروع پیاده‌سازی
 
@@ -64,10 +64,10 @@ version: 1
 
 ## ارجاعات
 
-- [[IDX-ORD-Overview|مدیریت سفارشات]]
-- [[IDX-INV-Overview|انبارداری چندمکانی]]
-- [[IDX-ZNC-Overview|چرخه حیات زینک و قالب]]
-- [[IDX-PRD-Overview|مدیریت خط تولید (MES)]]
-- [[IDX-DLV-Overview|تحویل و مجوز خروج]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
-- سوالات باز: [[KB-Root-Open-Questions]]
+- [مدیریت سفارشات](Modules/OrderManagement/IDX-ORD-Overview.md)
+- [انبارداری چندمکانی](Modules/Inventory/IDX-INV-Overview.md)
+- [چرخه حیات زینک و قالب](Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+- [مدیریت خط تولید (MES)](Modules/Production/IDX-PRD-Overview.md)
+- [تحویل و مجوز خروج](Modules/Delivery/IDX-DLV-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](ADR-Root-Proposed-Changes.md)
+- سوالات باز: [KB-Root-Open-Questions](KB-Root-Open-Questions.md)

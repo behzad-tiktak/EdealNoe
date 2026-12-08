@@ -38,6 +38,6 @@ version: 1
 
 ## ارجاعات
 
-- [[DLV-DOM-001-DeliveryOrder|سفارش تحویل]]
-- [[DLV-DOM-003-ExitGateLog|گزارش نگهبانی]]
-- [[IDX-DLV-Overview|راهنمای ماژول تحویل]]
+- [سفارش تحویل](DLV-DOM-001-DeliveryOrder.md)
+- [گزارش نگهبانی](DLV-DOM-003-ExitGateLog.md)
+- [راهنمای ماژول تحویل](../IDX-DLV-Overview.md)

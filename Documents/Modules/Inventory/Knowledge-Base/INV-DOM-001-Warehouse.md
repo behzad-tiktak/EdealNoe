@@ -13,8 +13,8 @@ updated: 2026-12-05
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-INV-Overview|راهنمای ماژول انبار]]"
-  - "[[INV-DOM-002-InventoryItem|موجودی انبار]]"
+  - "[راهنمای ماژول انبار](../IDX-INV-Overview.md)"
+  - "[موجودی انبار](INV-DOM-002-InventoryItem.md)"
 aliases:
   - موجودیت Warehouse
 version: 1
@@ -43,5 +43,5 @@ version: 1
 
 ## ارجاعات
 
-- [[INV-DOM-002-InventoryItem|موجودی انبار]]
-- [[INV-BIZ-001-Business-Rules|قوانین تجاری انبار]]
+- [موجودی انبار](INV-DOM-002-InventoryItem.md)
+- [قوانین تجاری انبار](INV-BIZ-001-Business-Rules.md)
