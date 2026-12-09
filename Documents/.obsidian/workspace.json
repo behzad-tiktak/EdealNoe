@@ -11,10 +11,14 @@
             "id": "0d1e72de3515a286",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "03-Diagrams/Zinc-State-Diagram.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Zinc-State-Diagram"
             }
           }
         ]
@@ -157,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "03-Diagrams/Zinc-State-Diagram.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,7 +189,7 @@
       "print:Print note": false
     }
   },
-  "active": "6b47039d49b62a08",
+  "active": "0d1e72de3515a286",
   "lastOpenFiles": [
     "BRD-Root-Business-Requirements.md",
     "03-Diagrams/Inventory-Flow.md",
