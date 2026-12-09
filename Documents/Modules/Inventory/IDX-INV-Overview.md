@@ -22,7 +22,7 @@ aliases:
   - ماژول انبارداری چندمکانی
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # ماژول انبارداری چندمکانی (Multi-Location Inventory)
 
 **توکن:** `INV`

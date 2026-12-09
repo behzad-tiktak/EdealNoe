@@ -13,6 +13,7 @@ version: 1
 aliases:
   - فلوچارت انبار
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # فلوچارت فرآیند انبار (Inventory Flow)
 
 این فلوچارت کلیه عملیات ورود و خروج انبار را با تفکیک نوع کالا و صاحب آن نشان می‌دهد.

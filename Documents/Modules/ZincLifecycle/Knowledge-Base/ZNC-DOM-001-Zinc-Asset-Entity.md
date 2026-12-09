@@ -20,7 +20,7 @@ aliases:
   - موجودیت ZincAsset
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت ZincAsset (زینک/قالب)
 
 ## جدول فیلدها

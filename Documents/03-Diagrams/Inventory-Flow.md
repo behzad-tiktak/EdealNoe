@@ -4,6 +4,7 @@ project: JCG-Core
 diagram_type: flowchart
 tags: [diagram, flow, inventory]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 📦 فلوچارت فرآیند انبار (Inventory Flow)
 
 این فلوچارت کلیه عملیات ورود و خروج انبار را با تفکیک نوع کالا و صاحب آن نشان می‌دهد.

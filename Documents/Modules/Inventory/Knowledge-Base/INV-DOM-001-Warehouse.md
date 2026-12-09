@@ -19,6 +19,7 @@ aliases:
   - موجودیت Warehouse
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 
 # موجودیت Warehouse (انبار)
 

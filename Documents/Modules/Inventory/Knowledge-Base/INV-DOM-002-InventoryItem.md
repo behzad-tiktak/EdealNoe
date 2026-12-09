@@ -19,7 +19,7 @@ aliases:
   - موجودی انبار
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت InventoryItem (موجودی انبار)
 
 ## جدول فیلدها

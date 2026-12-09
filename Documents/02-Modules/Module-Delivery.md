@@ -5,6 +5,7 @@ module: Delivery
 status: طراحی شده
 tags: [module, delivery, gate, credit, critical]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 🚚 ماژول تحویل و مجوز خروج (Delivery & Gate Control)
 
 ## اهمیت ماژول

@@ -11,6 +11,7 @@ security_classification: internal
 related_documents: []
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # نمودار حالت سفارش
 
 این نمودار چرخه حیات سفارش را نشان می‌دهد.

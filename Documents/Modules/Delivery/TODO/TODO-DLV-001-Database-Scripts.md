@@ -13,6 +13,7 @@ version: 1
 priority: High
 task_type: Technical Debt
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # تسک‌های پایگاه داده ماژول تحویل
 
 - [ ] پیاده‌سازی جدول DeliveryOrder

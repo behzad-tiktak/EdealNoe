@@ -21,7 +21,7 @@ aliases:
   - تسک‌های دیتابیس زینک
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # TODO: اسکریپت‌های پایگاه‌داده ماژول ZNC
 
 ## تسک‌های باقی‌مانده

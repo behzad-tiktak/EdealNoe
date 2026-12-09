@@ -11,6 +11,7 @@ security_classification: internal
 related_documents: []
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # فلوچارت فرآیند تولید
 
 این فلوچارت فرآیند کامل از لحظه تأیید سفارش تا تکمیل تولید و گزارش ضایعات را نشان می‌دهد.

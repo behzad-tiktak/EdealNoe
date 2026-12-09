@@ -21,7 +21,7 @@ aliases:
   - ماژول زینک و قالب
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # چرخه حیات زینک و قالب (Zinc Lifecycle)
 
 **توکن:** `ZNC`
