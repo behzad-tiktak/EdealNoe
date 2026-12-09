@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Documents/02-Modules/Module-Production.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Module-Production"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "860d492f38ada75f",
   "lastOpenFiles": [
+    "README.md",
     "Documents/KB-Root-Open-Questions.md",
     "Documents/Index.base",
     "Documents/IDX-Root-Overview.md",
@@ -215,7 +216,6 @@
     "Documents/Modules/Production/Knowledge-Base/PRD-DOM-002-ProductionStep.md",
     "Documents/Modules/Production/Knowledge-Base/PRD-DOM-001-ProductionOrder.md",
     "Documents/Modules/Production/Knowledge-Base/PRD-DIA-001-Production-Flow.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-BIZ-001-Business-Rules.md",
-    "Documents/Modules/OrderManagement/IDX-ORD-Overview.md"
+    "Documents/Modules/Production/Knowledge-Base/PRD-BIZ-001-Business-Rules.md"
   ]
 }
