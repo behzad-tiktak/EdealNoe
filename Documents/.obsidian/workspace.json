@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Diagrams/Zinc-State-Diagram.md",
+                "file": "KB-Root-Open-Questions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Zinc-State-Diagram"
+              "title": "KB-Root-Open-Questions"
             }
           }
         ]
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03-Diagrams/Zinc-State-Diagram.md",
+                "file": "KB-Root-Open-Questions.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
