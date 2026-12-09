@@ -11,6 +11,7 @@ security_classification: internal
 related_documents: []
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت سطر سفارش (Order Line Entity)
 
 این موجودیت برای مدیریت انواع مختلف کاغذ و ابعاد آن‌ها در یک سفارش واحد طراحی شده است.

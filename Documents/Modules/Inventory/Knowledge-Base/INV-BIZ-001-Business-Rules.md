@@ -13,6 +13,7 @@ version: 1
 aliases:
   - قوانین تجاری انبار
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # قوانین تجاری انبار (INV Business Rules)
 
 ## قوانین اصلی

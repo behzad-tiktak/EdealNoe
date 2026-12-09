@@ -11,6 +11,7 @@ security_classification: internal
 related_documents: []
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # قوانین تجاری مدیریت سفارشات
 
 1. **BR-ORD-01**: بررسی موجودی قبل از ثبت سفارش.

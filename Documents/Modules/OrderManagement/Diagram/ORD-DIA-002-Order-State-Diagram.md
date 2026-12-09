@@ -4,6 +4,7 @@ project: JCG-Core
 diagram_type: state
 tags: [diagram, state, order]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 🔄 نمودار حالت سفارش (Order State Diagram)
 
 این نمودار چرخه حیات کامل یک سفارش از لحظه ثبت تا تحویل نهایی را نشان می‌دهد.

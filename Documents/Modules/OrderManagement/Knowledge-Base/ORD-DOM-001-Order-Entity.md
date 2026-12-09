@@ -11,6 +11,7 @@ security_classification: internal
 related_documents: []
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت سفارش (Order Entity)
 
 این موجودیت اصلی‌ترین بخش در ماژول مدیریت سفارشات است که وضعیت سفارش، زمان‌بندی‌ها و اطلاعات کلیدی را نگهداری می‌کند.

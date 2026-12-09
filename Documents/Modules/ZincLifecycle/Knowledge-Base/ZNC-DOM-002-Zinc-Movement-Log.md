@@ -20,7 +20,7 @@ aliases:
   - تاریخچه حرکات زینک
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت ZincMovementLog (تاریخچه حرکات زینک)
 
 ## جدول فیلدها

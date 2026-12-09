@@ -11,6 +11,7 @@ security_classification: internal
 related_documents: []
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت ProductionStep (مراحل تولید)
 
 | فیلد | نوع | nullable | توضیح |

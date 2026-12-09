@@ -4,6 +4,7 @@ project: JCG-Core
 diagram_type: flowchart
 tags: [diagram, flow, order, registration]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 📝 فلوچارت ثبت سفارش (Order Registration Flow)
 
 این فلوچارت فرآیند کامل ثبت یک سفارش از لحظه تماس مشتری تا تعیین وضعیت اولیه را نشان می‌دهد.

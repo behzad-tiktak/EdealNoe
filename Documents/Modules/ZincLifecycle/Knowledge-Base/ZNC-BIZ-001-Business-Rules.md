@@ -20,6 +20,7 @@ aliases:
   - قوانین تجاری زینک
 version: 1
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 
 # قوانین تجاری چرخه حیات زینک و قالب (ZNC)
 

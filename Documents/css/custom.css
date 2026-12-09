@@ -10,32 +10,108 @@ body{
 p, h1, h2, h3, h4, h5, span, a, i, b, label, legend, .btn, input, textarea, select, ol, ul, q, blockquote, address, sub, sup, th, td, small, font-face, strong {
     font-family: "Vazir", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
-
-/* چیدمان منوی درختی در سمت راست */
+pre, code{
+	direction:ltr !important;
+}
+code span{
+	font-family: monospace !important;
+}
+/* ========== START ==========*/
+/* چیدمان سایدبار درختی فقط در صفحاتی که سایدبار دارند */
 @media (min-width: 900px) {
-  .markdown-body {
+  body:has(#sidebar-tree) .markdown-body {
     margin-right: 290px !important;
   }
   #sidebar-tree {
     position: fixed;
     top: 0;
     right: 0;
-    width: 260px;
+    width: 270px;
     height: 100vh;
     overflow-y: auto;
     background-color: #f6f8fa;
     border-left: 1px solid #d0d7de;
-    padding: 20px 15px;
+    padding: 16px;
     direction: rtl;
     text-align: right;
     z-index: 1000;
-  }
-  #sidebar-tree ul {
-    list-style: none;
-    padding-right: 10px;
-  }
-  #sidebar-tree li {
-    margin-bottom: 8px;
     font-size: 14px;
   }
 }
+
+.sidebar-header a {
+  font-weight: bold;
+  font-size: 15px;
+  text-decoration: none;
+  color: #0969da;
+}
+
+.tree-folder {
+  margin-bottom: 10px;
+}
+
+.tree-folder summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 5px 4px;
+  border-radius: 6px;
+  color: #1f2328;
+  user-select: none;
+}
+
+.tree-folder summary:hover {
+  background-color: #eaeef2;
+}
+
+.tree-folder ul {
+  list-style: none;
+  padding-right: 16px;
+  margin-top: 6px;
+  margin-bottom: 6px;
+  border-right: 1px solid #d0d7de;
+}
+
+.tree-folder li {
+  margin-bottom: 6px;
+}
+
+.tree-folder a {
+  text-decoration: none;
+  color: #424a53;
+  display: block;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+
+.tree-folder a:hover {
+  color: #0969da;
+  background-color: #eaeef2;
+}
+
+.tree-folder a.active-link {
+  color: #0969da;
+  font-weight: bold;
+  background-color: #ddf4ff;
+}
+
+/* استایل درختی برای صفحه اصلی (README) */
+.readme-tree {
+  margin-bottom: 12px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 10px 14px;
+  background-color: #f6f8fa;
+}
+
+.readme-tree summary {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  color: #1f2328;
+}
+
+.readme-tree ul {
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+/* ========== END ==========*/

@@ -19,7 +19,7 @@ aliases:
   - تراکنش انبار
 version: 1
 ---
-
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # موجودیت InventoryTransaction (تراکنش انبار)
 
 ## جدول فیلدها

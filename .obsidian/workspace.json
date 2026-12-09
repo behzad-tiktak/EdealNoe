@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "9a53290c00c8740a",
+    "type": "split",
+    "children": [
+      {
+        "id": "87220ac7c253bf28",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "860d492f38ada75f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Documents/Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "INV-BIZ-001-Business-Rules"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "006b814bbedde100",
+    "type": "split",
+    "children": [
+      {
+        "id": "c7b08e2ee06d381f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "851470d14faf7790",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1532688143357f86",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6e690119f01461f4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b0f31888dbed3275",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ffafbee74423aa6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "40fa5bdb868c228e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Documents/02-Modules/Module-Inventory.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ed32e37da9bd27b5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Documents/02-Modules/Module-Inventory.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "519282dab1c76e14",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f62346d4f44c8ece",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "123a4ca7f5c87fe8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Documents/02-Modules/Module-Inventory.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "860d492f38ada75f",
+  "lastOpenFiles": [
+    "Documents/Modules/Delivery/IDX-DLV-Overview.md",
+    "Documents/Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-003-ExitGateLog.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-002-ExitPermission.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-001-DeliveryOrder.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-BIZ-001-Business-Rules.md",
+    "Documents/03-Diagrams/Zinc-State-Diagram.md",
+    "Documents/03-Diagrams/Production-Flow.md",
+    "Documents/03-Diagrams/Order-State-Diagram.md",
+    "Documents/03-Diagrams/Order-Registration-Flow.md",
+    "Documents/03-Diagrams/Inventory-Flow.md",
+    "Documents/02-Modules/Module-Delivery.md",
+    "Documents/02-Modules/Module-ZincLifecycle.md",
+    "Documents/02-Modules/Module-Production.md",
+    "Documents/02-Modules/Module-OrderManagement.md",
+    "README.md",
+    "Documents/KB-Root-Open-Questions.md",
+    "Documents/Index.base",
+    "Documents/IDX-Root-Overview.md",
+    "Documents/IDX-Modules-Overview.md",
+    "Documents/BRD-Root-Business-Requirements.md",
+    "Documents/ADR-Root-Proposed-Changes.md",
+    "Documents/Modules/ZincLifecycle/IDX-ZNC-Overview.md",
+    "Documents/Modules/ZincLifecycle/TODO/TODO-ZNC-001-Database-Scripts.md",
+    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md",
+    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md",
+    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md"
+  ]
+}
