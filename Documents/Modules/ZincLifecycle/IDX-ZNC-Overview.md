@@ -13,10 +13,10 @@ updated: 2026-12-04
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-Modules-Overview|راهنمای ماژول‌ها]]"
-  - [[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]
-  - [[ZNC-DOM-002-Zinc-Movement-Log|تاریخچه حرکات زینک]]
-  - [[ZNC-BIZ-001-Business-Rules|قوانین تجاری زینک]]
+  - "[راهنمای ماژول‌ها](../../IDX-Modules-Overview.md)"
+  - [موجودیت ZincAsset](Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md)
+  - [تاریخچه حرکات زینک](Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md)
+  - [قوانین تجاری زینک](Knowledge-Base/ZNC-BIZ-001-Business-Rules.md)
 aliases:
   - ماژول زینک و قالب
 version: 1
@@ -70,7 +70,7 @@ version: 1
 
 ## نمودار حالت
 
-> ارجاع: [[ZNC-DIA-001-Zinc-State-Diagram]]
+> ارجاع: [ZNC-DIA-001-Zinc-State-Diagram](Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md)
 
 ## قوانین تجاری (Business Rules)
 
@@ -162,8 +162,8 @@ NotifyRelatedOrder("تولید متوقف شد")
 
 ## ارجاعات
 
-- نمودار حالت: [[ZNC-DIA-001-Zinc-State-Diagram]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول تولید: [[IDX-PRD-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- نمودار حالت: [ZNC-DIA-001-Zinc-State-Diagram](Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md)
+- ماژول انبار: [IDX-INV-Overview](../Inventory/IDX-INV-Overview.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../OrderManagement/IDX-ORD-Overview.md)
+- ماژول تولید: [IDX-PRD-Overview](../Production/IDX-PRD-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../../ADR-Root-Proposed-Changes.md)

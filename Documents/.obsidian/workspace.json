@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Modules/Inventory/Knowledge-Base/INV-DOM-001-Warehouse.md",
+                "file": "03-Diagrams/Production-Flow.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -171,7 +171,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -189,7 +189,7 @@
       "print:Print note": false
     }
   },
-  "active": "0d1e72de3515a286",
+  "active": "6b47039d49b62a08",
   "lastOpenFiles": [
     "BRD-Root-Business-Requirements.md",
     "03-Diagrams/Inventory-Flow.md",

@@ -146,7 +146,7 @@ flowchart LR
 ```
 ## ارجاعات
 
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- فرآیند تولید: [[Production-Flow|فلوچارت فرآیند تولید]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+- فرآیند تولید: [فلوچارت فرآیند تولید](Production-Flow.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)

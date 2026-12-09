@@ -37,8 +37,8 @@ version: 1
 
 ## ارجاعات
 
-- فلوچارت تولید: [[PRD-DIA-001-Production-Flow]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- فلوچارت تولید: [PRD-DIA-001-Production-Flow](Knowledge-Base/PRD-DIA-001-Production-Flow.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../OrderManagement/IDX-ORD-Overview.md)
+- ماژول انبار: [IDX-INV-Overview](../Inventory/IDX-INV-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../ZincLifecycle/IDX-ZNC-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../../ADR-Root-Proposed-Changes.md)

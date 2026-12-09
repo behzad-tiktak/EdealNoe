@@ -31,5 +31,5 @@ version: 1
 
 ## ارجاعات
 
-- [[RBAC-DOM-002-Users|کاربران]]
-- [[RBAC-DOM-003-Roles|نقش‌ها]]
+- [کاربران](RBAC-DOM-002-Users.md)
+- [نقش‌ها](RBAC-DOM-003-Roles.md)

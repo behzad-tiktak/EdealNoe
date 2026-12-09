@@ -1,0 +1,31 @@
+<script src="https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll('pre > code.language-mermaid, div.language-mermaid pre > code').forEach((el) => {
+      const container = el.closest('div.language-mermaid') || el.parentElement;
+      const div = document.createElement('div');
+      div.className = 'mermaid';
+      div.textContent = el.textContent;
+      container.replaceWith(div);
+    });
+
+    mermaid.initialize({ startOnLoad: true });
+  });
+</script>
+<!-- منوی درختی خودکار برای تمام صفحات -->
+<div id="sidebar-tree">
+  <h3>📑 فهرست مستندات</h3>
+  <ul>
+    <li><a href="{{ '/' | relative_url }}">🏠 صفحه اصلی (README)</a></li>
+    {% assign sorted_pages = site.html_pages | sort: "path" %}
+    {% for p in sorted_pages %}
+      {% unless p.name == "404.html" or p.path == "index.html" %}
+        <li>
+          <a href="{{ p.url | relative_url }}">
+            📄 {{ p.title | default: p.name | replace: ".html", "" }}
+          </a>
+        </li>
+      {% endunless %}
+    {% endfor %}
+  </ul>
+</div>

@@ -11,3 +11,31 @@ p, h1, h2, h3, h4, h5, span, a, i, b, label, legend, .btn, input, textarea, sele
     font-family: "Vazir", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
+/* چیدمان منوی درختی در سمت راست */
+@media (min-width: 900px) {
+  .markdown-body {
+    margin-right: 290px !important;
+  }
+  #sidebar-tree {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 260px;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: #f6f8fa;
+    border-left: 1px solid #d0d7de;
+    padding: 20px 15px;
+    direction: rtl;
+    text-align: right;
+    z-index: 1000;
+  }
+  #sidebar-tree ul {
+    list-style: none;
+    padding-right: 10px;
+  }
+  #sidebar-tree li {
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+}

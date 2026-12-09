@@ -130,7 +130,7 @@ flowchart TB
 |CreatedAt|datetime|تاریخ ایجاد|
 
 ## نمودار فرآیند
-ارجاع: [[Inventory-Flow|فلوچارت فرآیند انبار]]
+ارجاع: [فلوچارت فرآیند انبار](../03-Diagrams/Inventory-Flow.md)
 
 ## قوانین تجاری (Business Rules)
 
@@ -377,8 +377,8 @@ THEN
 
 ## ارجاعات
 
-- فلوچارت انبار: [[Inventory-Flow|فلوچارت فرآیند انبار]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- ماژول تولید: [[IDX-PRD-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- فلوچارت انبار: [فلوچارت فرآیند انبار](../03-Diagrams/Inventory-Flow.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../Modules/OrderManagement/IDX-ORD-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../Modules/ZincLifecycle/IDX-ZNC-Overview.md)
+- ماژول تولید: [IDX-PRD-Overview](../Modules/Production/IDX-PRD-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)

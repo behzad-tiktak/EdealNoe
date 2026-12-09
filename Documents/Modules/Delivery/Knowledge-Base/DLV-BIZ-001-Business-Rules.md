@@ -120,7 +120,7 @@ UPON EXIT:
 
 ## ارجاعات
 
-- [[DLV-DOM-001-DeliveryOrder|سفارش تحویل]]
-- [[DLV-DOM-002-ExitPermission|مجوز خروج]]
-- [[IDX-DLV-Overview|راهنمای ماژول تحویل]]
-- [[IDX-ZNC-Overview|ماژول زینک]]
+- [سفارش تحویل](DLV-DOM-001-DeliveryOrder.md)
+- [مجوز خروج](DLV-DOM-002-ExitPermission.md)
+- [راهنمای ماژول تحویل](../IDX-DLV-Overview.md)
+- [ماژول زینک](../../ZincLifecycle/IDX-ZNC-Overview.md)

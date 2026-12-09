@@ -14,8 +14,8 @@ updated: 2026-12-04
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-ZNC-Overview|راهنمای ماژول زینک]]"
-  - "[[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]"
+  - "[راهنمای ماژول زینک](../IDX-ZNC-Overview.md)"
+  - "[موجودیت ZincAsset](ZNC-DOM-001-Zinc-Asset-Entity.md)"
 aliases:
   - تاریخچه حرکات زینک
 version: 1
@@ -52,5 +52,5 @@ version: 1
 
 ## ارجاعات
 
-- [[ZNC-DOM-001-Zinc-Asset-Entity|موجودیت ZincAsset]]
-- [[ZNC-BIZ-001-Business-Rules|قوانین تجاری زینک]]
+- [موجودیت ZincAsset](ZNC-DOM-001-Zinc-Asset-Entity.md)
+- [قوانین تجاری زینک](ZNC-BIZ-001-Business-Rules.md)

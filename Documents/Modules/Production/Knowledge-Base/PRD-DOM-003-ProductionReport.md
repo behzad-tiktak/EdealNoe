@@ -37,5 +37,5 @@ version: 1
 
 ## ارجاعات
 
-- [[PRD-DOM-001-ProductionOrder|سفارش تولید]]
-- [[IDX-PRD-Overview|راهنمای ماژول تولید]]
+- [سفارش تولید](PRD-DOM-001-ProductionOrder.md)
+- [راهنمای ماژول تولید](../IDX-PRD-Overview.md)

@@ -41,4 +41,4 @@ version: 1
 
 ## ارجاعات
 
-- [[RBAC-DOM-004-Permissions|دسترسی‌ها]]
+- [دسترسی‌ها](RBAC-DOM-004-Permissions.md)

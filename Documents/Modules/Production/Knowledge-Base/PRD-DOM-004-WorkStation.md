@@ -32,5 +32,5 @@ version: 1
 
 ## ارجاعات
 
-- [[PRD-DOM-002-ProductionStep|مراحل تولید]]
-- [[IDX-PRD-Overview|راهنمای ماژول تولید]]
+- [مراحل تولید](PRD-DOM-002-ProductionStep.md)
+- [راهنمای ماژول تولید](../IDX-PRD-Overview.md)

@@ -31,5 +31,5 @@ version: 1
 
 ## ارجاعات
 
-- [[ZNC-DOM-002-Zinc-Movement-Log|حرکات زینک]] (ChangedByUserId)
-- [[INV-DOM-003-InventoryTransaction|تراکنش انبار]] (ChangedByUserId)
+- [حرکات زینک](../../ZincLifecycle/Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md) (ChangedByUserId)
+- [تراکنش انبار](../../Inventory/Knowledge-Base/INV-DOM-003-InventoryTransaction.md) (ChangedByUserId)

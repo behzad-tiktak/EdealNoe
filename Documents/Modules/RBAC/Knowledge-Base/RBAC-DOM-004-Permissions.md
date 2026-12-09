@@ -46,4 +46,4 @@ version: 1
 
 ## ارجاعات
 
-- [[RBAC-DOM-003-Roles|نقش‌ها]]
+- [نقش‌ها](RBAC-DOM-003-Roles.md)

@@ -13,11 +13,11 @@ updated: 2026-12-05
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[[IDX-Modules-Overview|راهنمای ماژول‌ها]]"
-  - "[[INV-DOM-001-Warehouse|موجودیت انبار]]"
-  - "[[INV-DOM-002-InventoryItem|موجودی انبار]]"
-  - "[[INV-DOM-003-InventoryTransaction|تراکنش انبار]]"
-  - "[[INV-BIZ-001-Business-Rules|قوانین تجاری انبار]]"
+  - "[راهنمای ماژول‌ها](../../IDX-Modules-Overview.md)"
+  - "[موجودیت انبار](Knowledge-Base/INV-DOM-001-Warehouse.md)"
+  - "[موجودی انبار](Knowledge-Base/INV-DOM-002-InventoryItem.md)"
+  - "[تراکنش انبار](Knowledge-Base/INV-DOM-003-InventoryTransaction.md)"
+  - "[قوانین تجاری انبار](Knowledge-Base/INV-BIZ-001-Business-Rules.md)"
 aliases:
   - ماژول انبارداری چندمکانی
 version: 1
@@ -160,12 +160,12 @@ flowchart TB
 
 ## قوانین تجاری (Business Rules)
 
-> ارجاع: [[INV-BIZ-001-Business-Rules|قوانین تجاری انبار]]
+> ارجاع: [قوانین تجاری انبار](Knowledge-Base/INV-BIZ-001-Business-Rules.md)
 
 ## ارجاعات
 
-- نمودار انبار: [[INV-DIA-001-Inventory-Flow]]
-- ماژول زینک: [[IDX-ZNC-Overview]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول تولید: [[IDX-PRD-Overview]]
-- ماژول تحویل: [[IDX-DLV-Overview]]
+- نمودار انبار: [INV-DIA-001-Inventory-Flow](Knowledge-Base/INV-DIA-001-Inventory-Flow.md)
+- ماژول زینک: [IDX-ZNC-Overview](../ZincLifecycle/IDX-ZNC-Overview.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../OrderManagement/IDX-ORD-Overview.md)
+- ماژول تولید: [IDX-PRD-Overview](../Production/IDX-PRD-Overview.md)
+- ماژول تحویل: [IDX-DLV-Overview](../Delivery/IDX-DLV-Overview.md)

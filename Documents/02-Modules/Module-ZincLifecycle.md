@@ -45,7 +45,7 @@ tags: [module, zinc, mold, critical]
 | Notes | string | توضیحات |
 
 ## نمودار حالت
-> ارجاع: [[Zinc-State-Diagram|نمودار حالت زینک]]
+> ارجاع: [نمودار حالت زینک](../03-Diagrams/Zinc-State-Diagram.md)
 
 ## قوانین تجاری
 
@@ -128,7 +128,7 @@ IF Zinc.Status CHANGED TO Damaged THEN CreateTask(CustomerService, "تعیین �
 6. **گزارش زینک‌های در دست مشتری**
 
 ## ارجاعات
-- نمودار حالت: [[Zinc-State-Diagram|نمودار حالت زینک]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- نمودار حالت: [نمودار حالت زینک](../03-Diagrams/Zinc-State-Diagram.md)
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../Modules/OrderManagement/IDX-ORD-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)

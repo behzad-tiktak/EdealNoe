@@ -118,8 +118,8 @@ flowchart LR
 
 ## ارجاعات
 
-- نمودار حالت سفارش: [[Order-State-Diagram|نمودار حالت سفارش]]
-- نمودار حالت زینک: [[Zinc-State-Diagram|نمودار حالت زینک]]
-- ماژول تولید: [[IDX-PRD-Overview]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- اصلاحات پیشنهادی: [[ADR-Root-Proposed-Changes]]
+- نمودار حالت سفارش: [نمودار حالت سفارش](Order-State-Diagram.md)
+- نمودار حالت زینک: [نمودار حالت زینک](Zinc-State-Diagram.md)
+- ماژول تولید: [IDX-PRD-Overview](../Modules/Production/IDX-PRD-Overview.md)
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)

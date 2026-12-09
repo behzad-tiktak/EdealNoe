@@ -100,7 +100,7 @@ flowchart TD
 
 ## ارجاعات
 
-- نمودار حالت سفارش: [[Order-State-Diagram|نمودار حالت سفارش]]
-- ماژول سفارشات: [[IDX-ORD-Overview]]
-- ماژول انبار: [[IDX-INV-Overview]]
-- فرآیند فروش مقوا: [[ADR-Root-Proposed-Changes#فروش-مقوا-از-شرکت-به-مشتری]]
+- نمودار حالت سفارش: [نمودار حالت سفارش](Order-State-Diagram.md)
+- ماژول سفارشات: [IDX-ORD-Overview](../Modules/OrderManagement/IDX-ORD-Overview.md)
+- ماژول انبار: [IDX-INV-Overview](../Modules/Inventory/IDX-INV-Overview.md)
+- فرآیند فروش مقوا: [ADR-Root-Proposed-Changes#فروش-مقوا-از-شرکت-به-مشتری](../ADR-Root-Proposed-Changes.md#فروش-مقوا-از-شرکت-به-مشتری)
