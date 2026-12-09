@@ -22,7 +22,8 @@
     {% assign pages_by_dir = site.html_pages | sort: "path" | group_by_exp: "item", "item.dir" %}
     {% for group in pages_by_dir %}
       {% if group.name != "/" %}
-        {% assign folder_name = group.name | remove_first: "/" | remove_last: "/" %}
+        <!-- {% assign folder_name = group.name | remove_first: "/" | remove_last: "/" %} -->
+		{% assign folder_name = group.name | split: "/" | last %}
         <details class="tree-folder" {% if page.dir == group.name %}open{% endif %}>
           <summary>📁 {{ folder_name }}</summary>
           <ul>
