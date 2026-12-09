@@ -12,4 +12,31 @@
     mermaid.initialize({ startOnLoad: true });
   });
 </script>
-
+{% unless page.url == "/" or page.url == "/index.html" %}
+<div id="sidebar-tree">
+  <div class="sidebar-header">
+    <a href="{{ '/' | relative_url }}">🏠 صفحه اصلی</a>
+  </div>
+  <hr>
+  <div class="sidebar-content">
+    {% assign pages_by_dir = site.html_pages | sort: "path" | group_by_exp: "item", "item.dir" %}
+    {% for group in pages_by_dir %}
+      {% if group.name != "/" %}
+        {% assign folder_name = group.name | remove_first: "/" | remove_last: "/" %}
+        <details class="tree-folder" {% if page.dir == group.name %}open{% endif %}>
+          <summary>📁 {{ folder_name }}</summary>
+          <ul>
+            {% for p in group.items %}
+              <li>
+                <a href="{{ p.url | relative_url }}" class="{% if p.url == page.url %}active-link{% endif %}">
+                  📄 {{ p.title | default: p.name | replace: ".html", "" }}
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+{% endunless %}
