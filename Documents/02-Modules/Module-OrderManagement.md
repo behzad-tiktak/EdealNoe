@@ -20,6 +20,7 @@ tags: [module, order, sales, core]
 ## موجودیت‌های اصلی (Entities)
 
 ### Order (سفارش)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -38,6 +39,7 @@ tags: [module, order, sales, core]
 | LastModifiedAt | datetime | آخرین تغییر |
 
 ### OrderLine (سطرهای سفارش - برای پشتیبانی از چند نوع کاغذ)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -56,6 +58,7 @@ tags: [module, order, sales, core]
 | AssignedMoldId | int? | شناسه قالب اختصاص‌یافته (در صورت نیاز) |
 
 ### OrderProcess (مراحل پردازش سفارش)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -70,6 +73,7 @@ tags: [module, order, sales, core]
 | RejectReason | string | دلیل رد |
 
 ### OrderComment (کامنت‌ها و یادداشت‌ها)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -80,6 +84,7 @@ tags: [module, order, sales, core]
 | IsSystemGenerated | bool | آیا سیستمی است (مثل تغییر وضعیت خودکار) |
 
 ### OrderStatusLog (تاریخچه تغییرات وضعیت)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |

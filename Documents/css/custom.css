@@ -10,6 +10,12 @@ body{
 p, h1, h2, h3, h4, h5, span, a, i, b, label, legend, .btn, input, textarea, select, ol, ul, q, blockquote, address, sub, sup, th, td, small, font-face, strong {
     font-family: "Vazir", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+pre, code{
+	direction:ltr !important;
+}
+code span{
+	font-family: monospace !important;
+}
 /* ========== START ==========*/
 /* چیدمان سایدبار درختی فقط در صفحاتی که سایدبار دارند */
 @media (min-width: 900px) {

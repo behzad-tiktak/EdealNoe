@@ -15,6 +15,7 @@ tags: [module, production, mes, manufacturing]
 ## موجودیت‌های اصلی (Entities)
 
 ### ProductionOrder (سفارش تولید)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -30,6 +31,7 @@ tags: [module, production, mes, manufacturing]
 | Notes | string | توضیحات |
 
 ### ProductionStep (مراحل تولید)
+
 | فیلد               | نوع       | توضیح                                              |
 | ------------------ | --------- | -------------------------------------------------- |
 | Id                 | int       | کلید اصلی                                          |
@@ -49,6 +51,7 @@ tags: [module, production, mes, manufacturing]
 | Notes              | string    | توضیحات                                            |
 
 ### ProductionStepLog (تاریخچه تغییرات مرحله)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -60,6 +63,7 @@ tags: [module, production, mes, manufacturing]
 | Notes | string | توضیحات |
 
 ### ProductionReport (گزارش تولید)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -75,6 +79,7 @@ tags: [module, production, mes, manufacturing]
 
 ### WorkStation (ایستگاه کاری)
 
+
 | فیلد       | نوع    | توضیح                        |
 | ---------- | ------ | ---------------------------- |
 | Id         | int    | کلید اصلی                    |
@@ -85,6 +90,7 @@ tags: [module, production, mes, manufacturing]
 | IsActive   | bool   | فعال/غیرفعال                 |
 
 ### ProductionSchedule (برنامه‌ریزی تولید)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |

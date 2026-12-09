@@ -14,6 +14,7 @@ tags: [module, delivery, gate, credit, critical]
 ## موجودیت‌های اصلی (Entities)
 
 ### DeliveryOrder (سفارش تحویل)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -37,6 +38,7 @@ tags: [module, delivery, gate, credit, critical]
 | Notes | string | توضیحات |
 
 ### DeliveryLog (تاریخچه تغییرات تحویل)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -48,6 +50,7 @@ tags: [module, delivery, gate, credit, critical]
 | Reason | string | دلیل تغییر |
 
 ### CustomerCredit (اعتبار مشتری)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -60,6 +63,7 @@ tags: [module, delivery, gate, credit, critical]
 | CalculationMethod | enum | Fixed/InventoryBased/Mixed |
 
 ### ExitPermission (مجوز خروج)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -76,6 +80,7 @@ tags: [module, delivery, gate, credit, critical]
 | GateKeeperId | int? | نگهبان تأییدکننده |
 
 ### ExitGateLog (گزارش نگهبانی)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |

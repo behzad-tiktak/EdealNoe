@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documents/02-Modules/Module-Production.md",
+                "file": "Documents/Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Module-Production"
+              "title": "INV-BIZ-001-Business-Rules"
             }
           }
         ]
@@ -190,6 +190,21 @@
   },
   "active": "860d492f38ada75f",
   "lastOpenFiles": [
+    "Documents/Modules/Delivery/IDX-DLV-Overview.md",
+    "Documents/Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-003-ExitGateLog.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-002-ExitPermission.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-001-DeliveryOrder.md",
+    "Documents/Modules/Delivery/Knowledge-Base/DLV-BIZ-001-Business-Rules.md",
+    "Documents/03-Diagrams/Zinc-State-Diagram.md",
+    "Documents/03-Diagrams/Production-Flow.md",
+    "Documents/03-Diagrams/Order-State-Diagram.md",
+    "Documents/03-Diagrams/Order-Registration-Flow.md",
+    "Documents/03-Diagrams/Inventory-Flow.md",
+    "Documents/02-Modules/Module-Delivery.md",
+    "Documents/02-Modules/Module-ZincLifecycle.md",
+    "Documents/02-Modules/Module-Production.md",
+    "Documents/02-Modules/Module-OrderManagement.md",
     "README.md",
     "Documents/KB-Root-Open-Questions.md",
     "Documents/Index.base",
@@ -201,21 +216,6 @@
     "Documents/Modules/ZincLifecycle/TODO/TODO-ZNC-001-Database-Scripts.md",
     "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md",
     "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md",
-    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md",
-    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-BIZ-001-Business-Rules.md",
-    "Documents/Modules/RBAC/IDX-RBAC-Overview.md",
-    "Documents/Modules/RBAC/Knowledge-Base/RBAC-DOM-005-UserRoles.md",
-    "Documents/Modules/RBAC/Knowledge-Base/RBAC-DOM-004-Permissions.md",
-    "Documents/Modules/RBAC/Knowledge-Base/RBAC-DOM-003-Roles.md",
-    "Documents/Modules/RBAC/Knowledge-Base/RBAC-DOM-002-Users.md",
-    "Documents/Modules/RBAC/Knowledge-Base/RBAC-DOM-001-Customers.md",
-    "Documents/Modules/Production/IDX-PRD-Overview.md",
-    "Documents/Modules/Production/TODO/TODO-PRD-001-Database-Scripts.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-DOM-004-WorkStation.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-DOM-003-ProductionReport.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-DOM-002-ProductionStep.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-DOM-001-ProductionOrder.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-DIA-001-Production-Flow.md",
-    "Documents/Modules/Production/Knowledge-Base/PRD-BIZ-001-Business-Rules.md"
+    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md"
   ]
 }

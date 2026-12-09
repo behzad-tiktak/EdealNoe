@@ -19,19 +19,23 @@
   </div>
   <hr>
   <div class="sidebar-content">
-    {% assign pages_by_dir = site.html_pages | sort: "path" | group_by_exp: "item", "item.dir" %}
-    {% for group in pages_by_dir %}
-      {% if group.name != "/" %}
-		{% assign folder_name = group.name | split: "/" | last %}
-        <details class="tree-folder" {% if page.dir == group.name %}open{% endif %}>
-          <summary>📁 {{ folder_name }}</summary>
+    {% assign md_pages = site.pages | where_exp: "p", "p.path contains '.md'" | sort: "path" %}
+    {% assign all_dirs = md_pages | map: "dir" | uniq %}
+
+    {% for d in all_dirs %}
+      {% if d != "/" %}
+        {% assign folder_name = d | split: "/" | last %}
+        <details class="tree-folder" {% if page.dir == d %}open{% endif %}>
+          <summary title="{{ d }}">📁 {{ folder_name }}</summary>
           <ul>
-            {% for p in group.items %}
-              <li>
-                <a href="{{ p.url | relative_url }}" class="{% if p.url == page.url %}active-link{% endif %}">
-                  📄 {{ p.title | default: p.name | replace: ".html", "" }}
-                </a>
-              </li>
+            {% for p in md_pages %}
+              {% if p.dir == d %}
+                <li>
+                  <a href="{{ p.url | relative_url }}" class="{% if p.url == page.url %}active-link{% endif %}">
+                    📄 {{ p.title | default: p.name | replace: ".md", "" }}
+                  </a>
+                </li>
+              {% endif %}
             {% endfor %}
           </ul>
         </details>

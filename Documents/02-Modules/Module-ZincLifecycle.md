@@ -17,6 +17,7 @@ tags: [module, zinc, mold, critical]
 ## موجودیت‌های اصلی (Entities)
 
 ### ZincAsset (زینک/قالب)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |
@@ -32,6 +33,7 @@ tags: [module, zinc, mold, critical]
 | LastStatusChangeAt | datetime | آخرین تغییر وضعیت |
 
 ### ZincMovementLog (تاریخچه حرکات)
+
 | فیلد | نوع | توضیح |
 |-------|------|--------|
 | Id | int | کلید اصلی |

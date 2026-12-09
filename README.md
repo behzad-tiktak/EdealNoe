@@ -1,17 +1,20 @@
-# This is README
 <link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 ## 📚 فهرست جامع پایگاه دانش
 
-{% assign pages_by_dir = site.html_pages | sort: "path" | group_by_exp: "item", "item.dir" %}
-{% for group in pages_by_dir %}
-  {% if group.name != "/" %}
+{% assign md_pages = site.pages | where_exp: "p", "p.path contains '.md'" | sort: "path" %}
+{% assign all_dirs = md_pages | map: "dir" | uniq %}
+
+{% for d in all_dirs %}
+  {% if d != "/" %}
 <details class="readme-tree" open>
-  <summary>📂 {{ group.name | split: "/" | last }}</summary>
+  <summary>📂 {{ d | split: "/" | last }}</summary>
   <ul>
-    {% for p in group.items %}
-      <li>
-        <a href="{{ p.url | relative_url }}">{{ p.title | default: p.name | replace: ".html", "" }}</a>
-      </li>
+    {% for p in md_pages %}
+      {% if p.dir == d %}
+        <li>
+          <a href="{{ p.url | relative_url }}">{{ p.title | default: p.name | replace: ".md", "" }}</a>
+        </li>
+      {% endif %}
     {% endfor %}
   </ul>
 </details>
