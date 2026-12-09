@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documents/Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",
-                "mode": "source",
+                "file": "Documents/02-Modules/Module-Inventory.md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "INV-BIZ-001-Business-Rules"
+              "title": "Module-Inventory"
+            }
+          },
+          {
+            "id": "4d66c50f261634b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Documents/Modules/Inventory/IDX-INV-Overview.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IDX-INV-Overview"
             }
           }
         ]
@@ -83,7 +97,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 370.16668701171875
   },
   "right": {
     "id": "b0f31888dbed3275",
@@ -188,8 +202,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "860d492f38ada75f",
+  "active": "851470d14faf7790",
   "lastOpenFiles": [
+    "Documents/Modules/ZincLifecycle/Diagram/ZNC-DIA-001-Zinc-State-Diagram.md",
+    "Documents/Modules/ZincLifecycle/Diagram",
+    "Documents/Modules/Production/Diagram/PRD-DIA-001-Production-Flow.md",
+    "Documents/Modules/Production/Diagram",
+    "Documents/Modules/OrderManagement/Diagram/ORD-DIA-002-Order-State-Diagram.md",
+    "Documents/Modules/OrderManagement/Diagram/ORD-DIA-001-Order-Registration-Flow.md",
+    "Documents/Modules/OrderManagement/Diagram",
+    "Documents/Modules/Inventory/Diagram/INV-DIA-001-Inventory-Flow.md",
+    "Documents/Modules/Inventory/Diagram",
+    "Documents/Modules/Inventory/IDX-INV-Overview.md",
+    "Documents/02-Modules/Module-Inventory.md",
+    "Documents/Modules/Inventory/Knowledge-Base/INV-BIZ-001-Business-Rules.md",
+    "Documents/Modules/Inventory/Knowledge-Base/INV-DOM-002-InventoryItem.md",
+    "Documents/KB-Root-Open-Questions.md",
+    "README.md",
+    "Documents/IDX-Modules-Overview.md",
+    "Documents/ADR-Root-Proposed-Changes.md",
+    "Documents/BRD-Root-Business-Requirements.md",
+    "Documents/IDX-Root-Overview.md",
     "Documents/Modules/Delivery/IDX-DLV-Overview.md",
     "Documents/Modules/Delivery/TODO/TODO-DLV-001-Database-Scripts.md",
     "Documents/Modules/Delivery/Knowledge-Base/DLV-DOM-003-ExitGateLog.md",
@@ -201,21 +234,6 @@
     "Documents/03-Diagrams/Order-State-Diagram.md",
     "Documents/03-Diagrams/Order-Registration-Flow.md",
     "Documents/03-Diagrams/Inventory-Flow.md",
-    "Documents/02-Modules/Module-Delivery.md",
-    "Documents/02-Modules/Module-ZincLifecycle.md",
-    "Documents/02-Modules/Module-Production.md",
-    "Documents/02-Modules/Module-OrderManagement.md",
-    "README.md",
-    "Documents/KB-Root-Open-Questions.md",
-    "Documents/Index.base",
-    "Documents/IDX-Root-Overview.md",
-    "Documents/IDX-Modules-Overview.md",
-    "Documents/BRD-Root-Business-Requirements.md",
-    "Documents/ADR-Root-Proposed-Changes.md",
-    "Documents/Modules/ZincLifecycle/IDX-ZNC-Overview.md",
-    "Documents/Modules/ZincLifecycle/TODO/TODO-ZNC-001-Database-Scripts.md",
-    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md",
-    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md",
-    "Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md"
+    "Documents/Index.base"
   ]
 }
