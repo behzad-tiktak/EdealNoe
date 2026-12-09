@@ -5,6 +5,7 @@ module: ZincLifecycle
 status: طراحی شده
 tags: [module, zinc, mold, critical]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 🔧 ماژول چرخه حیات زینک و قالب
 
 ## اهمیت ماژول

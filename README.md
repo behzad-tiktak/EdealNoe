@@ -1,4 +1,5 @@
 # This is README
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 ## 📚 فهرست جامع پایگاه دانش
 
 {% assign pages_by_dir = site.html_pages | group_by_exp: "item", "item.dir" %}

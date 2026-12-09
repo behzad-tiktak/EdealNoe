@@ -11,6 +11,7 @@ status: طراحی شده
 tags: [module, order, sales, core]
 
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 📋 ماژول مدیریت سفارشات (Order Management)
 
 ## اهمیت ماژول

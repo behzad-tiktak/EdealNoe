@@ -5,6 +5,7 @@ module: Inventory
 status: طراحی شده
 tags: [module, inventory, warehouse, critical]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 📦 ماژول انبارداری چندمکانی (Multi-Location Inventory)
 
 ## اهمیت ماژول

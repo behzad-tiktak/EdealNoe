@@ -5,6 +5,7 @@ module: Production
 status: طراحی شده
 tags: [module, production, mes, manufacturing]
 ---
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
 # 🏭 ماژول مدیریت خط تولید (Manufacturing Execution System)
 
 ## اهمیت ماژول
