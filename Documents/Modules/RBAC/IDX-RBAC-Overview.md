@@ -34,4 +34,4 @@ version: 1
 
 ## ارجاعات
 
-- [راهنمای ماژول‌ها](../../IDX-Modules-Overview.md)
+- [راهنمای ماژول‌ها](../IDX-Modules-Overview.md)

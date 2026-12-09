@@ -13,7 +13,7 @@ updated: 2026-12-05
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[راهنمای ماژول‌ها](../../IDX-Modules-Overview.md)"
+  - "[راهنمای ماژول‌ها](../IDX-Modules-Overview.md)"
   - "[موجودیت انبار](Knowledge-Base/INV-DOM-001-Warehouse.md)"
   - "[موجودی انبار](Knowledge-Base/INV-DOM-002-InventoryItem.md)"
   - "[تراکنش انبار](Knowledge-Base/INV-DOM-003-InventoryTransaction.md)"
@@ -164,7 +164,7 @@ flowchart TB
 
 ## ارجاعات
 
-- نمودار انبار: [INV-DIA-001-Inventory-Flow](Knowledge-Base/INV-DIA-001-Inventory-Flow.md)
+- نمودار انبار: [INV-DIA-001-Inventory-Flow](Diagram/INV-DIA-001-Inventory-Flow.md)
 - ماژول زینک: [IDX-ZNC-Overview](../ZincLifecycle/IDX-ZNC-Overview.md)
 - ماژول سفارشات: [IDX-ORD-Overview](../OrderManagement/IDX-ORD-Overview.md)
 - ماژول تولید: [IDX-PRD-Overview](../Production/IDX-PRD-Overview.md)

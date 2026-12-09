@@ -13,7 +13,7 @@ updated: 2026-12-04
 author: Team Leader
 security_classification: internal
 related_documents:
-  - "[راهنمای ماژول‌ها](../../IDX-Modules-Overview.md)"
+  - "[راهنمای ماژول‌ها](../IDX-Modules-Overview.md)"
   - [موجودیت ZincAsset](Knowledge-Base/ZNC-DOM-001-Zinc-Asset-Entity.md)
   - [تاریخچه حرکات زینک](Knowledge-Base/ZNC-DOM-002-Zinc-Movement-Log.md)
   - [قوانین تجاری زینک](Knowledge-Base/ZNC-BIZ-001-Business-Rules.md)
@@ -70,7 +70,7 @@ version: 1
 
 ## نمودار حالت
 
-> ارجاع: [ZNC-DIA-001-Zinc-State-Diagram](Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md)
+> ارجاع: [ZNC-DIA-001-Zinc-State-Diagram](Diagram/ZNC-DIA-001-Zinc-State-Diagram.md)
 
 ## قوانین تجاری (Business Rules)
 
@@ -162,7 +162,7 @@ NotifyRelatedOrder("تولید متوقف شد")
 
 ## ارجاعات
 
-- نمودار حالت: [ZNC-DIA-001-Zinc-State-Diagram](Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md)
+- نمودار حالت: [ZNC-DIA-001-Zinc-State-Diagram](Diagram/ZNC-DIA-001-Zinc-State-Diagram.md)
 - ماژول انبار: [IDX-INV-Overview](../Inventory/IDX-INV-Overview.md)
 - ماژول سفارشات: [IDX-ORD-Overview](../OrderManagement/IDX-ORD-Overview.md)
 - ماژول تولید: [IDX-PRD-Overview](../Production/IDX-PRD-Overview.md)

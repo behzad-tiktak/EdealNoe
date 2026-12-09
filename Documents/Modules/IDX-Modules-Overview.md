@@ -43,4 +43,4 @@ version: 1
 
 ## ارجاعات
 
-- [نمای کلی پروژه](IDX-Root-Overview.md)
+- [نمای کلی پروژه](../IDX-Root-Overview.md)

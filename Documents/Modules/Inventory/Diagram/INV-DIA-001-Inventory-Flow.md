@@ -1,19 +1,10 @@
 ---
-doc_type: diagram
-status: draft
-summary: فلوچارت فرآیند انبار (Inventory Flow) - ماژول INV
+title: فلوچارت فرآیند انبار
+project: JCG-Core
+diagram_type: flowchart
 tags: [diagram, flow, inventory]
-domain: inventory
-created: 2026-12-05
-updated: 2026-12-05
-author: Team Leader
-security_classification: internal
-related_documents: []
-version: 1
-aliases:
-  - فلوچارت انبار
 ---
-# فلوچارت فرآیند انبار (Inventory Flow)
+# 📦 فلوچارت فرآیند انبار (Inventory Flow)
 
 این فلوچارت کلیه عملیات ورود و خروج انبار را با تفکیک نوع کالا و صاحب آن نشان می‌دهد.
 
@@ -22,22 +13,43 @@ aliases:
 ```mermaid
 flowchart TB
     subgraph INV [سیستم انبارداری JCG-Core]
-        CI[انبار عمومی شرکت<br/>Company Inventory]
-        CC[انبار امانی مشتریان<br/>Customer Consignment]
-        WIP[انبار مجازی خط تولید<br/>Work in Progress]
-        SC[انبار ضایعات<br/>Scrap]
-        FIN[انبار محصول نهایی<br/>Finished Goods]
+        direction TB
+        
+        subgraph CI [انبار عمومی شرکت]
+            CI1[مقوای قابل فروش]
+            CI2[مواد مصرفی عمومی]
+        end
+        
+        subgraph CC [انبار امانی مشتریان]
+            CC1[(مشتری A)]
+            CC2[(مشتری B)]
+            CC3[(مشتری C)]
+            CC4[... سایر مشتریان]
+        end
+        
+        subgraph WIP [انبار مجازی خط تولید]
+            WIP1[مواد در حال مصرف]
+        end
+        
+        subgraph SC [انبار ضایعات]
+            SC1[ضایعات قابل فروش]
+            SC2[ضایعات اسقاط]
+        end
+        
+        subgraph ZA [آرشیو زینک و قالب]
+            ZA1[زینک‌های فعال]
+            ZA2[قالب‌های فعال]
+        end
     end
     
     CI -->|فروش به مشتری| CC
     CC -->|حواله برای تولید| WIP
-    WIP -->|تولید سالم| FIN
-    WIP -->|aatstعات| SC
+    WIP -->|گزارش تولید| SC
+    WIP -->|تولید سالم| FIN[انبار محصول نهایی]
     
     style CC fill:#74c0fc,stroke:#1971c2
     style WIP fill:#ffd43b,stroke:#f08c00
     style SC fill:#ff6b6b,stroke:#c92a2a,color:#fff
-    style FIN fill:#51cf66,stroke:#2f9e44,color:#fff
 ```
 
 ## فرآیند ورود به انبار
@@ -117,9 +129,23 @@ flowchart TD
     style ERR2 fill:#ff6b6b,stroke:#c92a2a,color:#fff
     style START fill:#51cf66,stroke:#2f9e44,color:#fff
 ```
-
+## اصل کلیدی: عدم امکان حذف arbitrary
+```mermaid
+flowchart LR
+    A[ثبت اشتباه در انبار] --> B{انباردار متوجه شد}
+    B -->|در همان روز| C[ثبت سند اصلاحی]
+    B -->|بعد از بستن روز| D[ثبت سند معکوس + سند جدید]
+    
+    C --> E[ثبت در Audit Log]
+    D --> E
+    
+    E --> F[موجودی نهایی صحیح می‌شود<br/>اما سابقه تغییرات حفظ می‌گردد]
+    
+    style F fill:#51cf66,stroke:#2f9e44,color:#fff
+```
 ## ارجاعات
 
 - ماژول انبار: [IDX-INV-Overview](../IDX-INV-Overview.md)
-- ماژول زینک: [IDX-ZNC-Overview](../../ZincLifecycle/IDX-ZNC-Overview.md)
-- فرآیند تولید: [IDX-PRD-Overview](../../Production/IDX-PRD-Overview.md)
+- ماژول زینک: [IDX-ZNC-Overview](../ZincLifecycle/IDX-ZNC-Overview.md)
+- فرآیند تولید: [فلوچارت فرآیند تولید](../Production/Diagram/PRD-DIA-001-Production-Flow.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../../ADR-Root-Proposed-Changes.md)

@@ -29,11 +29,11 @@ version: 1
 
 ## نمودارهای کلیدی
 
-- [نمودار حالت سفارش](03-Diagrams/Order-State-Diagram.md)
-- [نمودار حالت زینک](03-Diagrams/Zinc-State-Diagram.md)
-- [فلوچارت ثبت سفارش](03-Diagrams/Order-Registration-Flow.md)
-- [فلوچارت فرآیند تولید](03-Diagrams/Production-Flow.md)
-- [فلوچارت فرآیند انبار](03-Diagrams/Inventory-Flow.md)
+- [نمودار حالت سفارش](Modules/OrderManagement/Diagram/ORD-DIA-002-Order-State-Diagram.md)
+- [نمودار حالت زینک](Modules/ZincLifecycle/Diagram/ZNC-DIA-001-Zinc-State-Diagram.md)
+- [فلوچارت ثبت سفارش](Modules/OrderManagement/Diagram/ORD-DIA-001-Order-Registration-Flow.md)
+- [فلوچارت فرآیند تولید](Modules/Production/Diagram/PRD-DIA-001-Production-Flow.md)
+- [فلوچارت فرآیند انبار](Modules/Inventory/Diagram/INV-DIA-001-Inventory-Flow.md)
 
 ## وضعیت فعلی
 

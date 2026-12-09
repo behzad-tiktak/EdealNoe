@@ -123,6 +123,6 @@ THEN REQUIRE PhysicalStatusCheck(New, Used, Damaged)
 ```
 ## ارجاعات
 
-- نمودار حالت سفارش: [نمودار حالت سفارش](Order-State-Diagram.md)
-- ماژول زینک: [IDX-ZNC-Overview](../Modules/ZincLifecycle/IDX-ZNC-Overview.md)
-- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../ADR-Root-Proposed-Changes.md)
+- نمودار حالت سفارش: [نمودار حالت سفارش](../OrderManagement/Diagram/ORD-DIA-002-Order-State-Diagram.md)
+- ماژول زینک: [IDX-ZNC-Overview](../IDX-ZNC-Overview.md)
+- اصلاحات پیشنهادی: [ADR-Root-Proposed-Changes](../../ADR-Root-Proposed-Changes.md)
