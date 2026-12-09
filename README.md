@@ -6,7 +6,6 @@
 {% for group in pages_by_dir %}
   {% if group.name != "/" %}
 <details class="readme-tree" open>
-  /*<summary>📂 {{ group.name | remove_first: "/" | remove_last: "/" }}</summary>*/
   <summary>📂 {{ group.name | split: "/" | last }}</summary>
   <ul>
     {% for p in group.items %}
