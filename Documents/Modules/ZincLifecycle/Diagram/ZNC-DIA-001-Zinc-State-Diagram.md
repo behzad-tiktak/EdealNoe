@@ -4,7 +4,12 @@ project: JCG-Core
 diagram_type: state
 tags: [diagram, state, zinc, mold, critical]
 ---
+<<<<<<< HEAD:Documents/Modules/ZincLifecycle/Diagram/ZNC-DIA-001-Zinc-State-Diagram.md
 # 🔧 نمودار حالت زینک و قالب (Zinc/Mold State Diagram)
+=======
+<link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
+# نمودار حالت زینک و قالب (Zinc/Mold State Diagram)
+>>>>>>> a7c121483e5732f9b4a1b2a8298a452fdd6aa1b5:Documents/Modules/ZincLifecycle/Knowledge-Base/ZNC-DIA-001-Zinc-State-Diagram.md
 
 این نمودار یکی از **حیاتی‌ترین** بخش‌های سیستم است. زینک و قالب به عنوان **سرمایه امانی مشتری** نزد شرکت نگهداری می‌شوند و چرخه حیات آن‌ها باید با دقت کامل ردیابی شود.
 

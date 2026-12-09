@@ -5,7 +5,11 @@ diagram_type: flowchart
 tags: [diagram, flow, production, mes]
 ---
 <link rel="stylesheet" href="/EdealNoe/Documents/css/custom.css">
+<<<<<<< HEAD:Documents/Modules/Production/Diagram/PRD-DIA-001-Production-Flow.md
 # 🏭 فلوچارت فرآیند تولید (Production Flow)
+=======
+# فلوچارت فرآیند تولید
+>>>>>>> a7c121483e5732f9b4a1b2a8298a452fdd6aa1b5:Documents/Modules/Production/Knowledge-Base/PRD-DIA-001-Production-Flow.md
 
 این فلوچارت فرآیند کامل از لحظه تأیید سفارش تا تکمیل تولید و گزارش ضایعات را نشان می‌دهد.
 
